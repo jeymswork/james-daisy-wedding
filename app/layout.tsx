@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Cookie } from "next/font/google";
 import "./globals.css";
+import Navbar from "./components/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -33,9 +34,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col`}
       >
-        <div className="w-full h-20 bg-purple-300">
-          <p className={`text-white ${cookie.variable} italic font-semibold`}>James & Daisy</p>
-        </div>
+        <Navbar />
         {children}
       </body>
     </html>
